@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Confession</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="music-control">
+    <button id="music-toggle" aria-label="Toggle Background Music">
+      <i class="fas fa-music"></i>
+    </button>
+    <audio id="background-music" loop>
+      <source src="iris.mp3" type="audio/mp3" />
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <div class="container">
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide" id="slide1">
+          <div class="content">
+            <h1>Good Afternoon, baby!!</h1>
+            <p>I've been wanting to tell this to you bebi....</p>
+            <div class="heart-animation"><i class="fas fa-heart"></i></div>
+          </div>
+        </div>
+
+        <div class="swiper-slide" id="slide2">
+          <div class="content">
+            <h1>Flowers for you</h1>
+            <p>Before anything else. here's flowers for you</p>
+            <div class="image-container">
+              <img src="sya.jpg" alt="Flowers" />
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide" id="slide3">
+          <div class="content">
+            <h1>You’re beautiful, isha</h1>
+            <p>I can't imagine living without you :(</p>
+            <div class="image-container">
+              <img src="ishia1.jpg" alt="Your Portrait" />
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide" id="slide4">
+          <div class="content">
+            <h1>Your Pretty Eyes</h1>
+            <p>Just like your pretty eyes, I can't look away every time I talk to you, and I can't stop admiring everything about you.</p>
+            <div class="image-container">
+              <img src="pink.jpg" alt="Pretty Eyes" />
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide" id="slide5">
+          <div class="content video-container">
+            <h1>This is what I feel to you</h1>
+            <video id="video-slide" controls preload="metadata" muted playsinline>
+              <source src="video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+
+        <div class="swiper-slide" id="slide6">
+          <div class="content">
+            <p>
+            <h1>My Feelings For You</h1>
+            
+              I really like you, badly, and from the bottom of my heart baby, I love you...I will take this opportunities to tell it to you, how much I adore you, I mean I really like you even we just know each other for a week, and in that week I develop a feelings toward you, yeah this it is. If you give me a chance isha, I'll promise that I will take care your heart, and I will love you unconditionally baby, in God name, me as your GF(if ever) I'll say this with all my heart that I won't play your feelings, that I will take care of you, specially your feelings, I will give my all to you even in my 0 days, I won't giving up to you even in our up, and down, I won't raise my voice, and I'll be gentle to you, so if you gave me a chance I will make sure that I will take care of your heart >-< </p><br />
+            <p> <em>I will love you in your Up and Downs. I won't leave you when things got swallow, I promise that in the name of Jesus Christ, Cross my heart - till to die, AMEN.</em> </p>
+
+            </p>
+          </div>
+        </div>
+
+        <div class="swiper-slide" id="slide7">
+          <div class="content final-slide">
+            <h1>May I be your last, Tisha Balbastro? 💕</h1>
+            <div class="buttons">
+              <button id="yes-btn" class="confession-btn">Yes</button>
+              <button id="no-btn" class="confession-btn moving-btn">No</button>
+            </div>
+            <div id="response-message"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="swiper-button-next" tabindex="0" role="button" aria-label="Next slide"></div>
+      <div class="swiper-button-prev" tabindex="0" role="button" aria-label="Previous slide"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
